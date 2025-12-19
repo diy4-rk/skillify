@@ -17,6 +17,9 @@ class student
  System.out.println("Roll no : "+roll_no);
  }
 }
+void printoo(){
+    System.out.println("Helloooo");
+}
 
 class mark extends student
 {
